@@ -1,0 +1,14 @@
+[
+  {
+    "platform": "GitHub",
+    "icon": "Github",
+    "url": "https://github.com/tinolab",
+    "target": "_blank"
+  },
+  {
+    "platform": "Email",
+    "icon": "Mail",
+    "url": "mailto:hi@tino.im",
+    "target": "_self"
+  }
+]
